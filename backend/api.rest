@@ -1,0 +1,21 @@
+@url = http://localhost:7075
+
+###
+
+GET {{url}}/private/me
+Authorization: Bearer <ваш_токен>
+
+###
+
+GET {{url}}/private/news
+Authorization: Bearer <ваш_токен>
+
+###
+
+POST {{url}}/auth
+Content-Type: application/json
+
+{
+  "username": "vasya",
+  "password": "vasya"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "hw-ra-router-authentication-backend",
+  "description": "Домашнее задание к занятию «React Router» - Authentication Backend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Alex-EDG/HW_ra_router_Authentication.git"
+  },
+  "author": "Alexey Neronov",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Alex-EDG/HW_ra_router_Authentication/issues"
+  },
+  "homepage": "https://github.com/Alex-EDG/HW_ra_router_Authentication#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "passport": "^0.7.0",
+    "passport-http-bearer": "^1.0.1",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "nodemon": "^3.1.14"
+  }
+}

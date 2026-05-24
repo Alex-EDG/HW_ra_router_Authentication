@@ -1,0 +1,58 @@
+.toolbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+	background-color: rgb(240, 240, 240);
+}
+
+.toolbar-name {
+	font-weight: 400;
+	font-size: 24px;
+	margin-left: 20px;
+}
+
+.login-form,
+.auth {
+	display: flex;
+	margin-right: 20px;
+	gap: 10px;
+	align-items: center;
+}
+
+.login-form-input {
+	font-size: 18px;
+	border: 0.5px solid lightgray;
+	border-radius: 5px;
+	padding: 10px;
+}
+
+.login-form-login,
+.logout-btn {
+	cursor: pointer;
+	border-radius: 5px;
+	font-size: 18px;
+	padding: 10px 15px;
+	border: 1px solid green;
+	color: green;
+}
+
+.logout-btn {
+	padding: 10px 15px;
+	color: red;
+	border-color: red;
+}
+
+.logout-btn:hover {
+	color: white;
+	background-color: red;
+}
+
+.login-form-login:hover {
+	background-color: green;
+	color: white;
+}
+
+.img {
+	border-radius: 50%;
+}
